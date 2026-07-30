@@ -1,0 +1,114 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #16653c;
+  color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+}
+
+.table {
+  width: min(560px, 92vw);
+  padding: 2rem 0 3rem;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 0.25rem;
+  letter-spacing: 0.04em;
+}
+
+.rules {
+  margin: 0 0 2rem;
+  opacity: 0.75;
+  font-size: 0.9rem;
+}
+
+.hand {
+  background: rgba(0, 0, 0, 0.18);
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.hand h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.85;
+}
+
+.cards {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  min-height: 74px;
+}
+
+.card {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 74px;
+  border-radius: 8px;
+  background: #fdfdfd;
+  color: #16171a;
+  font-size: 1.05rem;
+  font-weight: 700;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.card--red {
+  color: #c0261f;
+}
+
+.card--hidden {
+  background: #21497f;
+  color: #cddcf5;
+}
+
+.result {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 1.25rem 0;
+}
+
+.error {
+  color: #ffd0d0;
+  background: rgba(140, 20, 20, 0.55);
+  border-radius: 8px;
+  padding: 0.6rem;
+}
+
+.controls {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+button {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: 0;
+  border-radius: 8px;
+  background: #f3d27a;
+  color: #23180a;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
